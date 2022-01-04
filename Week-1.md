@@ -1,24 +1,24 @@
 # Monday 1/03/2022
 
-### Jessie Guadarrama:
+### Jessie Guadarrama
 Today I attended the Revature orientation, installed environment software, and created Revature accounts.
 
-### Eric Florence :
+### Eric Florence
 Attended orientation in the morning, finished out all my paperwork and document uploads, attended training in the afternoon and learned more about SDLC and the different methodologies. After training I got windows set up in a virtual environment and downloaded necessary material.
 
-### Elias Calagiu:
+### Elias Calagiu
 Today I attended Revature orientation, completed all my onboarding requirements and met my batch and trainer. I then learned about the Software Development Cycle and the two primary methodologies used. Downloaded java environment. 
 
-### Mario Jimenez:
+### Mario Jimenez
 Attended the orientation meeting. Filled out some paperwork regarding ADP. Learned about SDLC and talked about the different implementations of Agile and Waterfall. Downloaded all the java enviroment files.
 
-### Justin Breaux:
+### Justin Breaux
 Attended orientation and first lecture about SDLC. Set up Revature email. Did all Environment setup with the package manager.
 
 # Tuesday 1/04/2022
 
-### Mario Jimenez:
+### Mario Jimenez
 Attended QC Orientation. Learned about Git / Git Bash and how to properly use its command system to clone / pull / push properly. Got divided into teams, picked a scrotum master and team name. Pushed name to github, and created wiki pages with team mates to keep track of standups.
 
-### Jessie Guadarrama:
+### Jessie Guadarrama
 Today I attended QC orientation and we discussed the Git workflow and how to push and pull to remote repos using GitHub. I met my Java-Beans teammates and set up our team repository. Later today I plan on reviewing notes and finishing downloading environment software.
