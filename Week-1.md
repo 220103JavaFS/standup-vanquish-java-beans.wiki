@@ -7,3 +7,5 @@ Eric Florence : Attended orientation in the morning, finished out all my paperwo
 Elias Calagiu: Today I attended Revature orientation, completed all my onboarding requirements and met my batch and trainer. I then learned about the Software Development Cycle and the two primary methodologies used. Downloaded java environment. 
 
 Mario Jimenez: Attended the orientation meeting. Filled out some paperwork regarding ADP. Learned about SDLC and talked about the different implementations of Agile and Waterfall. Downloaded all the java enviroment files.
+
+Justin Breaux: Attended orientation and first lecture about SDLC. Set up Revature email. Did all Environment setup with the package manager.
