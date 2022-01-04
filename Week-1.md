@@ -13,3 +13,5 @@ Justin Breaux: Attended orientation and first lecture about SDLC. Set up Revatur
 # Tuesday 1/04/2022
 
 Mario Jimenez: Attended QC Orientation. Learned about Git / Git Bash and how to properly use its command system to clone / pull / push properly. Got divided into teams, picked a scrotum master and team name. Pushed name to github, and created wiki pages with team mates to keep track of standups.
+
+Jessie Guadarrama: Today I attended QC orientation and we discussed the Git workflow and how to push and pull to remote repos using GitHub. I met my Java-Beans teammates and set up our team repository. Later today I plan on reviewing notes and finishing downloading environment software.
