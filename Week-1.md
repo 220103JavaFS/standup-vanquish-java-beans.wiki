@@ -1,4 +1,4 @@
-# Monday 1/04/2022
+# Tuesday 1/04/2022
 
 Jessie Guadarrama: Today I attended the Revature orientation, installed environment software, and created Revature accounts.
 
