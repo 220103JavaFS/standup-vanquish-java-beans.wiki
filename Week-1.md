@@ -29,3 +29,7 @@ Attended QC orientation then after went to normal training where I learned more 
 ### Elias Calagiu
 
 Attended QC orientation, discussed Git workflow, got into our scrum team and set up repository. Learned about basic computer languages, then went onto Java and the JVM and JRE. Completed a Hello World program. Today I look forward to learning about our first project and getting to work on it.
+
+### Justin Breaux
+
+After QC orientation, learned more about Git, then met with Scrum team to come up with group name and created our repo. Completed first assignment of editing the read me file. Atended more lecture about Java and wrote a Hello World program, and into to IntelliJ. Looking forward to more coding today and starting on our project.
