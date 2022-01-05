@@ -1,4 +1,4 @@
-# Monday 1/03/2022
+# Tuesday 1/04/2022
 
 ### Jessie Guadarrama
 Today I attended the Revature orientation, installed environment software, and created Revature accounts.
@@ -15,7 +15,7 @@ Attended the orientation meeting. Filled out some paperwork regarding ADP. Learn
 ### Justin Breaux
 Attended orientation and first lecture about SDLC. Set up Revature email. Did all Environment setup with the package manager.
 
-# Tuesday 1/04/2022
+# Wednesday 1/05/2022
 
 ### Mario Jimenez
 Attended QC Orientation. Learned about Git / Git Bash and how to properly use its command system to clone / pull / push properly. Got divided into teams, picked a scrotum master and team name. Pushed name to github, and created wiki pages with team mates to keep track of standups.
@@ -25,3 +25,7 @@ Today I attended QC orientation and we discussed the Git workflow and how to pus
 
 ### Eric Florence
 Attended QC orientation then after went to normal training where I learned more about Git and proper version control protocol. In the afternoon I got together with my SCRUM team and set up our GitHub repo and then after got into some intro Java and built a Hello World program.
+
+### Elias Calagiu
+
+Attended QC orientation, discussed Git workflow, got into our scrum team and set up repository. Learned about basic computer languages, then went onto Java and the JVM and JRE. Completed a Hello World program. Today I look forward to learning about our first project and getting to work on it.
