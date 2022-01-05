@@ -22,3 +22,6 @@ Attended QC Orientation. Learned about Git / Git Bash and how to properly use it
 
 ### Jessie Guadarrama
 Today I attended QC orientation and we discussed the Git workflow and how to push and pull to remote repos using GitHub. I met my Java-Beans teammates and set up our team repository. Later today I plan on reviewing notes and finishing downloading environment software.
+
+### Eric Florence
+Attended QC orientation then after went to normal training where I learned more about Git and proper version control protocol. In the afternoon I got together with my SCRUM team and set up our GitHub repo and then after got into some intro Java and built a Hello World program.
