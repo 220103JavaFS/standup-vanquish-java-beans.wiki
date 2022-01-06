@@ -33,3 +33,5 @@ Attended QC orientation, discussed Git workflow, got into our scrum team and set
 ### Justin Breaux
 
 After QC orientation, learned more about Git, then met with Scrum team to come up with group name and created our repo. Completed first assignment of editing the read me file. Atended more lecture about Java and wrote a Hello World program, and into to IntelliJ. Looking forward to more coding today and starting on our project.
+
+# Thursday 1/06/2022
