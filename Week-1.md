@@ -43,3 +43,7 @@ Attended lecture training most of the day and covered Java Variables, Scopes, Ob
 ### Jessie Guadarrama
 
 In the first half of training, I learned about the fundamentals of Java such as methods, variables, and scopes. Then I attended the health benefits meeting and proceeded to go to lunch. After lunch, I learned more about Java inheritance, constructors, and castings. I looked over the first project assigned and began writing notes on how this project would build and structured. After class, I reviewed the lecture notes and set up the kanban board in GitHub.
+
+### Justin Breaux
+
+Yesterday, attended lecture about Java methods, variables, objects, classes, and the concepts of inheritance and casting. Attended meeting about company benefits. Received Project 0 and started brainstorming ideas. Today, got connected to our batch’s group on Revature Connect. Started research on Java password encryption. 
