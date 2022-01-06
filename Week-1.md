@@ -39,3 +39,7 @@ After QC orientation, learned more about Git, then met with Scrum team to come u
 ### Eric Florence
 
 Attended lecture training most of the day and covered Java Variables, Scopes, Objects, Constructors, Inheritance and Casting. Received Project 0 and spent some good time drafting out my different classes for a banking app. Attended the orientation meeting for benefits and then spent some time after training reviewing the demo code. 
+
+### Jessie Guadarrama
+
+In the first half of training, I learned about the fundamentals of Java such as methods, variables, and scopes. Then I attended the health benefits meeting and proceeded to go to lunch. After lunch, I learned more about Java inheritance, constructors, and castings. I looked over the first project assigned and began writing notes on how this project would build and structured. After class, I reviewed the lecture notes and set up the kanban board in GitHub.
