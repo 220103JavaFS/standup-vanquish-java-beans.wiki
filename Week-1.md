@@ -47,3 +47,7 @@ In the first half of training, I learned about the fundamentals of Java such as 
 ### Justin Breaux
 
 Yesterday, attended lecture about Java methods, variables, objects, classes, and the concepts of inheritance and casting. Attended meeting about company benefits. Received Project 0 and started brainstorming ideas. Today, got connected to our batch’s group on Revature Connect. Started research on Java password encryption. 
+
+### Mario Jimenez
+Yesterday we learned a bit about Java, Primitives, Methods and Variables. Attended the Orientation meeting for benefits. We got our project0 which showed everything we will be learning next week. After class I was able to setup my PostgreSQL locally and play around with it a little.
+today I'm looking forward to organizing my Kanban board and get a structure of the work flow that I'll be performing for project0
