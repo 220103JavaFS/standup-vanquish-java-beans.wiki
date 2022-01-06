@@ -51,3 +51,7 @@ Yesterday, attended lecture about Java methods, variables, objects, classes, and
 ### Mario Jimenez
 Yesterday we learned a bit about Java, Primitives, Methods and Variables. Attended the Orientation meeting for benefits. We got our project0 which showed everything we will be learning next week. After class I was able to setup my PostgreSQL locally and play around with it a little.
 today I'm looking forward to organizing my Kanban board and get a structure of the work flow that I'll be performing for project0
+
+### Elias Calagiu
+
+Yesterday we started talking about the basics of computers and their programming languages. Then we moved on to high-level programming languages and dove into Java specifically. I then attended our Revature Benefits meeting. After that and lunch I looked over project 0 after it was assigned and began preliminary planning for an Employee Management System. Today I look forward to more lecture with core Java and more work on my project. 
