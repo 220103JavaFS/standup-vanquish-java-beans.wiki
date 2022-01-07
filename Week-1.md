@@ -60,3 +60,7 @@ Yesterday we started talking about the basics of computers and their programming
 
 ### Mario Jimenez
 Yesterday we learned about Control Flow, working with if statements, switch statements, arrays we talked about throwables , talked about java lang, and some of the utility libraries that are included the library. Attended a group presentation on their final project, and learned what to expect to be graded on. Today I'm looking forward getting my timesheets done and learning more coding
+
+### Eric Florence
+
+Spent most of the day in training covering a lot more core Java like Method Overloading/Overriding, Control Flow, Switch Statements, Memory management and Throwables/Error handling. Also attended a P3 presentation from another Revature group and gained a lot of perspective on where we’ll be ending up in a couple months. After training spent time reviewing notes and setting up a weekly study and project building plan.
