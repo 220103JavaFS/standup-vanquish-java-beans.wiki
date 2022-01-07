@@ -64,3 +64,7 @@ Yesterday we learned about Control Flow, working with if statements, switch stat
 ### Eric Florence
 
 Spent most of the day in training covering a lot more core Java like Method Overloading/Overriding, Control Flow, Switch Statements, Memory management and Throwables/Error handling. Also attended a P3 presentation from another Revature group and gained a lot of perspective on where we’ll be ending up in a couple months. After training spent time reviewing notes and setting up a weekly study and project building plan.
+
+### Jessie Guadarrama
+
+Today I attended a lecture and learned a lot about control flow, strings, arrays, and throwables. After seeing a final project presentation, I was amazed at how far we will be expected to learn in about two months. I spent time outside of class going over the notes, and I plan on reviewing notes and getting started on the project over the weekend.
