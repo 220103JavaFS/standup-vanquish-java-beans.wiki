@@ -68,3 +68,7 @@ Spent most of the day in training covering a lot more core Java like Method Over
 ### Jessie Guadarrama
 
 Today I attended a lecture and learned a lot about control flow, strings, arrays, and throwables. After seeing a final project presentation, I was amazed at how far we will be expected to learn in about two months. I spent time outside of class going over the notes, and I plan on reviewing notes and getting started on the project over the weekend.
+
+### Justin Breaux
+
+Yesterday, attended lecture about method polymorphism, control flow, Strings, Arrays, and Throwables. Also attended a showcase of a final project. Fleshed out use case for Project 0. This weekend I will get a lot of studying done to review the week’s notes. 
