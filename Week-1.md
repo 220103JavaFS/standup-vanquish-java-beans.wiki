@@ -57,3 +57,6 @@ today I'm looking forward to organizing my Kanban board and get a structure of t
 Yesterday we started talking about the basics of computers and their programming languages. Then we moved on to high-level programming languages and dove into Java specifically. I then attended our Revature Benefits meeting. After that and lunch I looked over project 0 after it was assigned and began preliminary planning for an Employee Management System. Today I look forward to more lecture with core Java and more work on my project. 
 
 # Friday 1/07/2022
+
+### Mario Jimenez
+Yesterday we learned about Control Flow, working with if statements, switch statements, arrays we talked about throwables , talked about java lang, and some of the utility libraries that are included the library. Attended a group presentation on their final project, and learned what to expect to be graded on. Today I'm looking forward getting my timesheets done and learning more coding
