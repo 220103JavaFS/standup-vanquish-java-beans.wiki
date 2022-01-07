@@ -55,3 +55,5 @@ today I'm looking forward to organizing my Kanban board and get a structure of t
 ### Elias Calagiu
 
 Yesterday we started talking about the basics of computers and their programming languages. Then we moved on to high-level programming languages and dove into Java specifically. I then attended our Revature Benefits meeting. After that and lunch I looked over project 0 after it was assigned and began preliminary planning for an Employee Management System. Today I look forward to more lecture with core Java and more work on my project. 
+
+# Friday 1/07/2022
