@@ -72,3 +72,7 @@ Today I attended a lecture and learned a lot about control flow, strings, arrays
 ### Justin Breaux
 
 Yesterday, attended lecture about method polymorphism, control flow, Strings, Arrays, and Throwables. Also attended a showcase of a final project. Fleshed out use case for Project 0. This weekend I will get a lot of studying done to review the week’s notes. 
+
+### Elias Calagiu
+
+Yesterday lecture taught me about polymorphism, arrays, Strings, etc. Attended a showcase of a batch's final project/Today I hope to take more dilligent notes and follow along with my trainer's demos. 
