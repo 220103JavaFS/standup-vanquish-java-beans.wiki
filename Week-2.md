@@ -35,14 +35,19 @@ Yesterday we were assigned an assignment; worked on it overloading set implement
 # Wednesday 1/12/2022
 
 ### Justin Breaux
+Yesterday, attended lecture about Javalin and JSON. Most of the day was spent in 1 on 1’s so, so had a lot of time to work on my Project 0, getting my classes built and implemented the 3-layer architecture. My 1 on 1 went well, and he said I earned a Green on my QC. Today, we will learn about SQL and databases. Afterward, I’ll probably start implementing that into my project as well.
 
 ### Elias Calagiu
+Yesterday we learned more about Javalin and threads along with JSON and HTTP calls to Postman. Had my one on one with Tim and got good feedback on the set implementation activity and QC. Spent the rest of the afternoon getting project0 started. Today I look forward to getting started with SQL and later implementing a database for my project. 
 
 ### Eric Florence
+Attended training in the morning and learned more on Javalin and implementing three layer architecture with HTTP calls through Postman. Had my 1-1 with Tim during lunch and then spent the rest of the day rebuilding my project 0 and connecting a few classes through the 3 layers of DAO, Services and Controllers to produce checking account and customer profiles in Postman.
 
 ### Jessie Guadarrama
+Yesterday, I took notes on Javalin, threads, and JSON objects in a short lecture. My 1 on 1 with Tim went well and I found out I also did well on my QC responses. For the rest of the day I worked on my project and  got a better understanding of how to set up the 3 layered structure as well as getting the models figured out by rewatching the class demo. Today, I hope to learn about MySQL in order to implement a database for my project.
 
 ### Mario Jimenez
+Yesterday we talked about multi-threading more in depth, we talked about what threads are and what states they have. We talked about JSON. Then we went on our 1-on-1 and talked about how we wrote those methods. Today I'm looking forward to learning more about databases so i can implement it in my project0.
 
 # Thursday 1/13/2022
 
