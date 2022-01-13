@@ -52,14 +52,19 @@ Yesterday we talked about multi-threading more in depth, we talked about what th
 # Thursday 1/13/2022
 
 ### Justin Breaux
+Yesterday learned about cloud computing, databases, and SQL, and created AWS RDS and connected with DBeaver to create and work with databases. Afterward, I worked on my Project 0, adding more functionality. Today will be more lectures, and I still need to take the Java quiz. If I have time, I will also start building my database structures.
 
 ### Elias Calagiu
+Attended lecture and training and learned about cloud systems and specifically AWS and the different services therein. Set up my own AWS account. We then moved on to SQL and the dialect we’re using Postgres. Dove into the different sublanguages and commands used in each and then followed along with the demonstration. Set up the preliminary schemas and tables in my project 0. Today I’m looking forward to learning more and hopefully getting close to having acquired all knowledge necessary to complete my project. 
 
 ### Eric Florence
+Attended training the whole day and learned all about Cloud Services and AWS where I set up my database. Then we moved on to SQL, its datatypes, dialects and sublanguages. At the end of that we used DBeaver to go in and link up our AWS database and created some sample tables with the different layers and sublanguages. 
 
 ### Jessie Guadarrama
+In training yesterday, I created a new AWS account and learned how to create an instance in RDS. In addition, we went over SQl and the different types of datatypes, dialects, sublanguages, and important keywords. The demo on building a database on DBeaver was really helpful in showing how to create an interactive set of data, and after training I spent my time building my employee database and reviewing notes.
 
 ### Mario Jimenez
+Yesterday we went over Amazon Web Services, registered an account and learned how to create a database. After that we talked about SQL and the different types of Dialects, Data Types and sub languages. After class I was able to create a database for my project 0 , access it through my program and store some values in it. Today I'm looking forward to learning more and getting more of my project0 done.
 
 # Friday 1/14/2022
 
