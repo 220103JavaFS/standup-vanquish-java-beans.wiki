@@ -69,14 +69,19 @@ Yesterday we went over Amazon Web Services, registered an account and learned ho
 # Friday 1/14/2022
 
 ### Justin Breaux
+Yesterday, learned more about SQL and seeing demos on DBeaver. I worked on writing the script to build my databases. Today we should be learning how to connect with that in our IntelliJ code, and then we’ll have everything we need to go through and finish our project. The extended weekend will give plenty of time to work on the project and prepare the presentation for the QC. 
 
 ### Elias Calagiu
+Continued SQL training with normalization, joins, subqueries, set operations, scalar and aggregate functions and ended with views. Reviewed my notes from the day after training and worked on project 0. Looking forward to the long weekend to get the vast majority of the project done and for today the full functionality demo should help me visualize exactly how it should look.
 
 ### Eric Florence
+Spent most of the day in training continuing on SQL and learning about about Cardinality and the fundamentals for relational databases and joining tables. Also learned about Normal Forms and how to properly structure a database and tables. Worked a lot on on my project 0 and restructured my classes to work with factories and got password encryption working. ***ask about video recordings missing
 
 ### Jessie Guadarrama
+Yesterday’s training consisted of diving deeper into SQl and going over normalization and normal forms. To add on, we covered triggers, storage procedures, and joins as well as demoing the implementation of these concepts.In the evening, I reviewed the daily notes and improved my database to be able to have the proper relationships between data. Hopefully today I can see the demo on how to set up a project and get all the layers connected and functioning.
 
 ### Mario Jimenez
+Yesterday we talked about the 3 different normalization forms of SQL, joins operations and how to use statements to show information. We also talked about subqueries and aggregation, functions and queries. Today I’m looking forward to seeing the full demo, so we can integrate everything else.
 
 
 
