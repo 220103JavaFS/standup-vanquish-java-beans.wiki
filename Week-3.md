@@ -33,3 +33,20 @@ Yesterday’s training consisted of learning the fundamentals of HTML and CSS wh
 
 ### Mario Jimenez
 Yesterday we went over html and css, we learned about HTML elements, attributes / html list and tables. We were given some extra time to work on the project. I got a lot of functionalities done. Looking forward to finishing my project today and learning about some javascript.
+
+# Thursday 1/20/2022 SPRINT REVIEW
+
+### Justin Breaux
+I definitely should have thought through more of the functionality from the get go and setting a clear plan. I kept changing things as I was going and getting different ideas for different functionalities. Maybe better use of the kanban board earlier on would have helped. I ended up being pretty comfortable with the database and the PostgreSQL side and liked the way that turned out. 
+
+### Elias Calagiu
+This first project was a new and eye-opening experience for me. I underestimated the overall time it would take to correctly implement all the functionality necessary. The time constraint was the biggest issue; I was really close to getting all the functionality in there, but didn’t quite make it in time so that will be something I will be sure to improve on. Being diligent about how making one change to one level like the database will affect the models, DAO and its implementations, controllers and how much time it takes to get all those changes done. The implementations themselves were going well, but I didn’t give myself enough time to complete them all. I was very good about my git commits and kanban board and will take that diligence into my next project. 
+
+### Eric Florence
+My biggest trial with project 0 was the time constraint. I spent a lot of time working on the project but a big part of that time was reviewing notes and rewatching lectures so felt pretty rushed going through the actual coding. Being rushed definitely took away from the time I needed to spend thinking about the database structure and logic. If i could do it again i would love to have more time to take things one step at a time to really make sure i’m building everything well from the beginning. I ended up wasting a lot of time having to backtrack, restructure the database, and debug.  
+
+### Jessie Guadarrama
+Overall, Project 0 went better than I expected, and I am a lot more comfortable using Java. I have more understanding on how the overall functionality and workflow go in a project sprint. I should keep reviewing class material to keep topics and concepts fresh in my mind, and have a better code structure planned out before actually coding. Time was a major constraint and implementing features not covered in training held me back since I had to rely on my own judgment and research. All in all, I feel good about the project, keep a positive outlook and ready to improve day by day.
+
+### Mario Jimenez
+I personally feel like I did pretty good with the project0; I learned a lot about the three layered app because it’s the first time I've worked on an application this way. I think one of the things I did really well was handling user input and returning different messages based on fields. Something that I'd like to improve on the next project is my database relations , and possibly creating better interfaces for my DAO layer so the code is less redundant
