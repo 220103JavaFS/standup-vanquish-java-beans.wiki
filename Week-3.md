@@ -58,7 +58,7 @@ I personally feel like I did pretty good with the project0; I learned a lot abou
 Yesterday, I gave my Project 0 presentation, then did a sprint review with my scrum team. Afterward, we learned more about JS. After class, I completed the week 3 quiz on SQL and JDBC and read a bit about XSS. Today I look forward to hearing about our next project. 
 
 ### Elias Calagiu
-
+Yesterday I gave my Project0 presentation and attended everyone else’s and did our sprint retrospectives. We learned more about JavaScript and looked up Cross Site Scripting Attacks. I look forward to checking out what our next project will be today and learning more about javascript.  
 
 ### Eric Florence
 Spent the morning in project presentations and then in the afternoon covered more topics in JavaScript like the DOM and Event Propagation. Then after training I spent some time watching videos to review topics and then researched Cross Site Scripting. 
