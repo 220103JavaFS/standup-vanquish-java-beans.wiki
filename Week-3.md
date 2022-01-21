@@ -50,3 +50,23 @@ Overall, Project 0 went better than I expected, and I am a lot more comfortable 
 
 ### Mario Jimenez
 I personally feel like I did pretty good with the project0; I learned a lot about the three layered app because it’s the first time I've worked on an application this way. I think one of the things I did really well was handling user input and returning different messages based on fields. Something that I'd like to improve on the next project is my database relations , and possibly creating better interfaces for my DAO layer so the code is less redundant
+
+
+# Friday 1/21/2022
+
+### Justin Breaux
+Yesterday, I gave my Project 0 presentation, then did a sprint review with my scrum team. Afterward, we learned more about JS. After class, I completed the week 3 quiz on SQL and JDBC and read a bit about XSS. Today I look forward to hearing about our next project. 
+
+### Elias Calagiu
+
+
+### Eric Florence
+Spent the morning in project presentations and then in the afternoon covered more topics in JavaScript like the DOM and Event Propagation. Then after training I spent some time watching videos to review topics and then researched Cross Site Scripting. 
+
+### Jessie Guadarrama
+I was finally able to present my project 0 yesterday and see my colleagues’  projects as well. After lunch, we learned about JS DOM manipulation and event handlers and propagation. I read up on XSS after class and reviewed this week's notes on front-end topics. This weekend I plan to review a lot of material, take the quiz and brainstorm my project.
+
+### Mario Jimenez
+Yesterday we did our presentation, which I think went great. We learned some Javascript and learned about Document Object Model, Event propagation, and how to manipulate html elements. Learned a lot about cross-site scripting. Today I'm looking forward to learn
+what our project 1 is going to be about!
+
