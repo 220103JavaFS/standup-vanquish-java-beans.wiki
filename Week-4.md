@@ -38,3 +38,6 @@ In training went over JUnit and learned about Test Driven Development. After we 
 
 In yesterday’s training we covered JUnit testing, Mockito, and other concepts of testing code before it is implemented. After the notes, we had a QC coding assessment which I struggled with, and hopefully I can improve on coding challenges. After training, I worked on setting up the HTML pages for Project 1.
 
+## Mario Jimenez
+
+Yesterday we learned about JUnit testing, and using Mockito to mock classes and the annotations. We then took a test on Java / SQL I think I did pretty well. Today I’m looking forward to my 1 on 1
