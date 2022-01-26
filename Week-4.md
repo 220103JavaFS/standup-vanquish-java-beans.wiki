@@ -41,3 +41,67 @@ In yesterday’s training we covered JUnit testing, Mockito, and other concepts 
 ## Mario Jimenez
 
 Yesterday we learned about JUnit testing, and using Mockito to mock classes and the annotations. We then took a test on Java / SQL I think I did pretty well. Today I’m looking forward to my 1 on 1
+
+## Wednesday 1/26/22
+
+## Justin Breaux
+
+Yesterday we had our 1 on 1s, which went well. We also had plenty of time to work on our projects, so Elias and I did some paired  programming setting up the models and some controllers. Last night, I finished writing some tests and the script for our database. 
+
+Pair-programming partner(s): Elias
+Time spent as navigator: Two 30 minute sessions
+Time spent as pilot: Two 30 minute sessions
+What did you work on: building models and controllers
+What did you learn as a navigator: It helped to get an idea of the bigger picture with how everything was going to work together. 
+What did you learn as a pilot: It was helpful having someone go through the structure, so I didn’t have to reference back as much. 
+Do you believe that this session was useful for your project? Why or why not: Yes, it helped us get on the same page about how everything was going to be set up. 
+
+## Elias Calagiu
+
+Yesterday we worked nearly the entire time on our project which was great got all the DAO layers done and nearly finished with testing. One on One’s went quite well and today I look forward to EC2 and getting started on the front end of Project1.
+
+Pair-programming partner(s): Justin
+Time spent as navigator: Two 30 minute sessions
+Time spent as pilot: Two 30 minute sessions
+What did you work on: building models and controllers
+
+What did you learn as a navigator: It was good to see another member of my cohort’s process as it really was the first time I’d seen someone other than Tim go through and code.
+
+What did you learn as a pilot: Paired programming can save you so much time when a second pair of eyes can see a simple mistake such as erroneously instantiating a new class as “UserDao” rather than “UserDAO”. Something as simple as that may have taken me a half hour to finally figure out, but with Justin navigating it was spotted immediately.
+
+Do you believe that this session was useful for your project? Yes, I thought it was very helpful to go through the setup and structure of our project together as it got everyone on the same page. 
+
+## Eric Florence
+
+Pair-programming partner(s): Mario Jimenez
+Time spent as navigator: 3.5 hrs
+Time spent as pilot: 3.5 hrs
+What did you work on: Our backend and TDD, got all the DAO layers tested and most of the backend working
+What did you learn as a navigator: paying close attention to details as well as the overall scope of where we needed to go next
+What did you learn as a pilot: being open to suggestions and ideas, getting real-time input was super helpful
+Do you believe that this session was useful for your project? Why or why not: very useful, having two heads working together made debugging and the overall workflow very efficient. Also provided a great opportunity to learn from each other and design our backend in a working and concise way
+
+## Jessie Guadarrama
+
+Yesterday I had a 1 on 1 and learned I did good overall on  my first project, and spent almost the entire day with my team setting up our project. After training, I finished setting up HTML static pages for the front end of project 1.
+
+Pair-programming partner(s): Ian Martin & Mike Ludwig
+Time spent as navigator: 2 hour
+Time spent as pilot: 30 mins
+What did you work on: Setting up 3 layered structure and starting tests
+What did you learn as a navigator: It’s important to know what you want the pilot to code and have great communication with one another. 
+What did you learn as a pilot: A pilot needs to trust the navigator and also have good communication. Even if the pilot is unsure of what is being implemented, the partnered system helps build and test code together.
+Do you believe that this session was useful for your project? Why or why not: Yes, although I did not spend a lot of time as the pilot. We spent most of the day cleaning up our 3 layered system before getting to tests. We had issues with our tests which slowed our progress, but progress was made nonetheless.
+
+## Mario Jimenez
+
+Yesterday we did paired programming most of the day which was really useful because we were able to map out most of our backend. We attended our 1-on-1 which went pretty good I just need to study a bit of my Javascript terminology. Today I’m looking forward to learning about EC2 since that’ll be what we’ll be using for deployment.
+
+Pair-programming partner(s):
+Time spent as navigator: about 3 and half hrs
+Time spent as pilot: about 3 and half hrs
+What did you work on: We worked on testing our service / dao layers and also on our controllers
+What did you learn as a navigator: as a navigator I was able to learn a lot from Eric, just seeing how he was structuring his code and some tricks about intellij that I didn’t know
+What did you learn as a pilot: As a pilot I was able to be observed which is a first for me but it was really fun Eric was able to help me catch some errors that otherwise would’ve taken me much longer to debug
+Do you believe that this session was useful for your project? Why or why not: I believe this was really useful because you can also learn a lot from programming together with someone and it’s also pretty fun.
+
