@@ -87,10 +87,10 @@ Yesterday I had a 1 on 1 and learned I did good overall on  my first project, an
 
 Pair-programming partner(s): Ian Martin & Mike Ludwig
 Time spent as navigator: 2 hour
-Time spent as pilot: 30 mins
+Time spent as pilot: 0 mins
 What did you work on: Setting up 3 layered structure and starting tests
 What did you learn as a navigator: It’s important to know what you want the pilot to code and have great communication with one another. 
-What did you learn as a pilot: A pilot needs to trust the navigator and also have good communication. Even if the pilot is unsure of what is being implemented, the partnered system helps build and test code together.
+What did you learn as a pilot: I was unable to be a pilot for the test implementation as I spent most of the time guiding my partner in git commands for setting up their branch, and navigating in helping debug a test issue on a shared screen. A pilot needs to trust the navigator and also have good communication. Even if the pilot is unsure of what is being implemented, the partnered system helps build and test code together.
 Do you believe that this session was useful for your project? Why or why not: Yes, although I did not spend a lot of time as the pilot. We spent most of the day cleaning up our 3 layered system before getting to tests. We had issues with our tests which slowed our progress, but progress was made nonetheless.
 
 ## Mario Jimenez
