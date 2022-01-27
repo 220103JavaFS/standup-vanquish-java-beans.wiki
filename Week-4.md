@@ -106,3 +106,23 @@ What did you learn as a pilot: As a pilot I was able to be observed which is a f
 Do you believe that this session was useful for your project? Why or why not: I believe this was really useful because you can also learn a lot from programming together with someone and it’s also pretty fun.
 
 ## Thursday 1/27/22
+
+## Justin Breaux
+
+Yesterday we learned more about Gradle, DevOps, CI/CD, different DevOps tools, and containers vs virtual machines, and we set up our EC2. We also had some time to work on our project 1 together. There was a little confusion about who was going to be doing what, but we went through and settled on our decisions and put them on our kanban board. Afterward, I downloaded Docker and worked on my implementations for our project. 
+
+##Elias Calagiu
+
+Yesterday we learned about DevOps pipelines, containerization vs virtual machines and the pros and cons therein. Set up EC2 on AWS.  Worked on our project for a little while during Tim’s meetings and finished off by installing Docker. Worked on the project for about an hour and a half yesterday and got about halfway through the implementations and should be all done with that after work today and looking forward to getting started on the frontend.  
+
+## Eric Florence
+
+In training we learned about containers and virtual machines and all the tools that we’ll be using in the full pipelines of DevOps for Continuous integration and development. Spent some time in the afternoon working with mario getting the rest of our testing done for our backend. Then after the training day got Docker downloaded and then spent a couple hours working on the front end getting HTML pages drafted out and worked on a Javascript dropdown button. 
+
+## Jessie Guadarrama
+
+Yesterday we covered DevOps, EC2, containerization, and virtual machines, and after reviewing notes containerization and DevOps made more sense. I set up an EC2 instance in AWS and managed to connect it with my local machine. I spent some time touching up the HTML files and added some simple JavaScript implementation in the login functionality and employee buttons. I also installed Docker Desktop and got it up and running after signing up and installing WSL-2.
+
+## Mario Jimenez
+
+So yesterday we learned about Gradle DevOps, CI/CD and Containerization. We went on amazon and created EC2. After that we talked about Virtual Machines and then went on to work a little bit more on our project. We were working on Mockito which gave us a bit of problems but eventually we got it in the end. Today I'm looking forward to getting our containers going on Docker and actually learning how to use them properly.
