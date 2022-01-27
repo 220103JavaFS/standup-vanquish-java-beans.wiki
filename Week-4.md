@@ -105,3 +105,4 @@ What did you learn as a navigator: as a navigator I was able to learn a lot from
 What did you learn as a pilot: As a pilot I was able to be observed which is a first for me but it was really fun Eric was able to help me catch some errors that otherwise would’ve taken me much longer to debug
 Do you believe that this session was useful for your project? Why or why not: I believe this was really useful because you can also learn a lot from programming together with someone and it’s also pretty fun.
 
+## Thursday 1/27/22
