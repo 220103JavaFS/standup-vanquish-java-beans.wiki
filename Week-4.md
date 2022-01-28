@@ -126,3 +126,26 @@ Yesterday we covered DevOps, EC2, containerization, and virtual machines, and af
 ## Mario Jimenez
 
 So yesterday we learned about Gradle DevOps, CI/CD and Containerization. We went on amazon and created EC2. After that we talked about Virtual Machines and then went on to work a little bit more on our project. We were working on Mockito which gave us a bit of problems but eventually we got it in the end. Today I'm looking forward to getting our containers going on Docker and actually learning how to use them properly.
+
+## Friday 1/28/22
+
+## Justin Breaux
+
+Yesterday we learned about Docker and Jenkins, and then we did some demos. Afterward, we talked a bit about the next steps for our project. This morning, I completed the weekly quiz. Today, we’ll be learning about S3’s.
+
+## Elias Calagiu
+
+Spent training yesterday with Docker and Jenkins along with Webhooks. Created some very basic HTML pages for our Employee and Login pages for project1 and reviewed my notes. Today I look forward to learning more in lecture and then taking the Java weekly Quiz. Look forward to studying over the weekend and getting some JavaScript functionality in there. 
+
+## Eric Florence
+
+Spent the day in training going through a DevOps pipeline build with Jenkins and EC2. Had a tough go of it trying to get things to work in my virtual machine/mac and couldn’t get things to ultimately work. So spent time reorganizing our front end for project1. Got our main pages drafted out with HTML/JS and connections made to our backend.   
+
+## Jessie Guadarrama
+
+In yesterday’s training, we covered jenkins, docker, and EC2 connectivity and then we did a demo putting all the concepts into practice. There were issues creating a job on Jenkins related to the Gradle build which made me unable to continue following along with the demo so I will have to go back and rewatch the demo. After training, I took the week 3 quiz and then spent a couple hours figuring out the JavaScript for one of my HTML pages.
+
+## Mario Jimenez
+
+Yesterday we learned a lot about jenkins, docker and how to set up a  local and remote pipeline in our EC2. We talked a little bit more in depth about docker commands, how it creates containers and images and also created our Dockerfile which has a very interesting syntax. We had some time for pair programming in which we finished a lot more parts in our project.
+
