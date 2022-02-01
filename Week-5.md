@@ -1,4 +1,25 @@
-Daily Standup Monday 1/31/2022
+# Daily Standup 2/1/2022
+
+
+Justin Breaux
+Yesterday we had our 1 on 1s and QC, which both went well, though QC was pretty tough. We also had some time to work on our project, so we were able to fix up our tests and implementations. I spent a little time looking into having pictures for the receipts, so we’ll see if we end up having time to implement that. 
+
+Elias Calagiu
+Yesterday I spent the morning working on the project with Justin, got our test implementations all good. Studied a little bit for QC and one on one’s. QC could have gone better but one on one’s went really well. After training I spent a few hours on login and employee functionality on project1 - had some trouble with cors but think I got that figured out. Those pages are nearly complete so I'm looking forward to finishing up tonight. Looking forward to learning about angular today and taking diligent notes. 
+
+Eric Florence
+Spent most of the day working on our Project 1 waiting for 1 on 1s. Made it through our input validations on the JS pages and added some additional styling. In the afternoon, did our QC and then after work spent a couple hours reading up on image uploading using JS and how to put and retrieve an image file through the JDBC and database. 
+Jessie Guadarrama
+
+Yesterday we had QC in which we were assessed on week 4 material and it went better than I expected. We did not learn any new material, but I managed to meet with my project 1 team and work on our project. New issues occurred with the login and registration functionality, and we need to implement data to display now on the front end.
+
+Mario Jimenez
+
+Yesterday we had our QC meeting. I spent most of the morning studying for it, which helped a lot but could’ve been a little better. We were able to get our user validation done for most of our pages, and some of the styling done as well. Today I’m looking forward to learning some Angular to hopefully be able to implement it into our project.
+
+
+
+# Daily Standup Monday 1/31/2022
 
 
 Justin Breaux
