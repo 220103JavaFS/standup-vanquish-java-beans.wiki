@@ -1,3 +1,25 @@
+# Daily Standup 2/2/2022
+
+Justin Breaux
+Yesterday we learned about NodeJS, Angular, and typescript, and we did a couple of demos of single page applications and routing. Today we’ll learn about portfolios, and hopefully we can have time to work on our project some more. 
+
+Elias Calagiu
+Yesterday we learned about Angular, NodeJs and TypeScript. Talked further about Single Page Applications and Routing. Ran into some issues after training with my code functionality so look forward to getting that all squared away and finishing up. Today I look forward to finishing the functionality of our project1 and being introduced to our Portfolios. 
+
+Eric Florence
+Spent a full day in training going over Angular and Typescript and did a couple demos. After training spent several hours with Mario getting image uploading and retrieval/rendering working for our project. Then spent some more time this morning getting image hover to work and figuring out how to make the image pop-up/expand when clicked on. 
+Jessie Guadarrama
+
+We covered Angular and how to set up single-page applications along with webpacks. After training, I spent some hours doing console log tests for the data object we get back from the database, but had trouble implementing the for loops to properly display the data in a table. Today, I look forward to how I can create my portfolio and dive deeper into angular.
+
+Mario Jimenez
+
+Yesterday we talked about NodeJS, TypeScript and Angular Single Pages with Routing. We saw some demos on how it all comes together with Angular Components , Data binding, webpacks and NgModel.Today I’m looking forward to learn about our portfolios and seeing how that’s going to look for our employers
+
+
+
+
+
 # Daily Standup 2/1/2022
 
 
