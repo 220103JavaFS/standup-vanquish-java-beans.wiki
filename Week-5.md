@@ -1,4 +1,4 @@
-# Daily Standup 2/2/2022
+# Daily Standup Wednesday 2/2/2022
 
 Justin Breaux
 Yesterday we learned about NodeJS, Angular, and typescript, and we did a couple of demos of single page applications and routing. Today we’ll learn about portfolios, and hopefully we can have time to work on our project some more. 
@@ -20,7 +20,7 @@ Yesterday we talked about NodeJS, TypeScript and Angular Single Pages with Routi
 
 
 
-# Daily Standup 2/1/2022
+# Daily Standup Tuesday 2/1/2022
 
 
 Justin Breaux
