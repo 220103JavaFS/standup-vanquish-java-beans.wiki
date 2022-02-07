@@ -1,4 +1,4 @@
-# Daily Standup Monday 2/07/2022
+# Monday 2/07/2022
 
 ### Justin Breaux
 On Friday, we had our showcase for Project 1, which went very well. Afterward, we learned abo
@@ -16,7 +16,7 @@ Friday consisted of project 1 presentations and overall I am glad with my work a
 ### Mario Jimenez
 On Friday we did our project1 presentations, which I think went really well then, we learned about Jasmine and Karma which are the default testing tools for angular. Jasmine is the testing framework that allows you to write unit tests. Karma is the task runner, it works with Jasmine and will hot-reload tests if changes are made. After that we got divided into our groups for Project2 and we got our schema done after setting out our ideas.
 
-# Daily Standup Tuesday 2/08/2022
+# Tuesday 2/08/2022
 
 ### Justin Breaux
 
@@ -28,7 +28,7 @@ On Friday we did our project1 presentations, which I think went really well then
 
 ### Mario Jimenez
 
-# Daily Standup Wednesday 2/09/2022
+# Wednesday 2/09/2022
 
 ### Justin Breaux
 
@@ -40,7 +40,7 @@ On Friday we did our project1 presentations, which I think went really well then
 
 ### Mario Jimenez
 
-# Daily Standup Thursday 2/10/2022
+# Thursday 2/10/2022
 
 ### Justin Breaux
 
@@ -52,7 +52,7 @@ On Friday we did our project1 presentations, which I think went really well then
 
 ### Mario Jimenez
 
-# Daily Standup Friday 2/11/2022
+# Friday 2/11/2022
 
 ### Justin Breaux
 
