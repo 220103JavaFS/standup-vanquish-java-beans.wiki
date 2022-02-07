@@ -20,7 +20,7 @@ Friday consisted of learning about Javascript and setting up fetch requests and 
 
 Friday we learned about AJAX, Fetch and REST. We also reviewed HTTP requests, and then got broken down into our pair programming teams. Today I am looking forward to getting more programming done for projec1 with Eric.
 
-### Tuesday 1/25/22
+# Tuesday 1/25/22
 
 ### Justin Breaux
 
