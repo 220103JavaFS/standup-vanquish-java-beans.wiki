@@ -18,48 +18,48 @@ On Friday we did our project1 presentations, which I think went really well then
 
 # Daily Standup Tuesday 2/08/2022
 
-Justin Breaux
+### Justin Breaux
 
-Elias Calagiu
+### Elias Calagiu
 
-Eric Florence
+### Eric Florence
 
-Jessie Guadarrama
+### Jessie Guadarrama
 
-Mario Jimenez
+### Mario Jimenez
 
 # Daily Standup Wednesday 2/09/2022
 
-Justin Breaux
+### Justin Breaux
 
-Elias Calagiu
+### Elias Calagiu
 
-Eric Florence
+### Eric Florence
 
-Jessie Guadarrama
+### Jessie Guadarrama
 
-Mario Jimenez
+### Mario Jimenez
 
 # Daily Standup Thursday 2/10/2022
 
-Justin Breaux
+### Justin Breaux
 
-Elias Calagiu
+### Elias Calagiu
 
-Eric Florence
+### Eric Florence
 
-Jessie Guadarrama
+### Jessie Guadarrama
 
-Mario Jimenez
+### Mario Jimenez
 
 # Daily Standup Friday 2/11/2022
 
-Justin Breaux
+### Justin Breaux
 
-Elias Calagiu
+### Elias Calagiu
 
-Eric Florence
+### Eric Florence
 
-Jessie Guadarrama
+### Jessie Guadarrama
 
-Mario Jimenez
+### Mario Jimenez
