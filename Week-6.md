@@ -19,14 +19,19 @@ On Friday we did our project1 presentations, which I think went really well then
 # Tuesday 2/08/2022
 
 ### Justin Breaux
+Yesterday we had our QC and 1 on 1s which went well. In between those, our scrum team was able to make progress on Project 2, building our database and repositories, and setting up our pipeline with an EC2 and an S3 bucket. We also divided up the features for everyone to work on.  Today we will have a meeting with the client that we will be interviewing for at the end of training, and we’ll start learning about the Spring framework. 
 
 ### Elias Calagiu
+Yesterday we worked on project 2 between QC and one on one’s, got our ec2 and s3 buckets figured out and built the database out. Assigned which features will be worked on by whom. Looking forward to meeting the team at Cognizant CDE and learning about Spring boot. 
 
 ### Eric Florence
+Yesterday spent the day between 1 on 1’s and QC which went well. In between those meetings we worked as a SCRUM  group on our project 2. We got our database built, use case diagram drawn out, got our pipeline set up on an ec2 and got some static files set up on an s3 bucket and linked up to our ec2 to test the connection.
 
 ### Jessie Guadarrama
+Yesterday we had QC and I think it went well overall, and I got to spend most of the day working with my scrum team setting up our project. I’m excited to start working on the application and working on the decisions feature with Elias. We created our two repos for our project, and created a user flow diagram. I also watched my team members set up the project in EC2 and jenkins.
 
 ### Mario Jimenez
+Yesterday we worked on Project2 most of the day. We were able to get a lot done for the initial build of our project. We were able to set up our repos, pipelines, s3 buckets, database. Got our database schema done as well as a use case diagram. We went through our QC and 1-on-1 about p1 which went great. Today I'm looking forward to the meeting with cognizant and learning about spring boot.
 
 # Wednesday 2/09/2022
 
