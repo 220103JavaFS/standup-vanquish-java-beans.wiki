@@ -44,6 +44,9 @@ Yesterday we worked on Project2 most of the day. We were able to get a lot done 
 ### Jessie Guadarrama
 
 ### Mario Jimenez
+Yesterday we met with the client that wants to hire us which is Cognizant CDE, seems like
+a pretty interesting company, we were able to ask some questions. After that we started talking about the spring Framework, how it all works, the different terminologies, and we talked about Spring BeansInversion of Control Spring Container, Spring Modules and Projects. Then we demoed some dependency injection methods, talked about the bean lifecycle , wiring and annotations. Today I'm looking forward to learning some spring boot and eventually spring mvc so we can start implementing those tools in our project.
+
 
 # Thursday 2/10/2022
 
