@@ -36,12 +36,16 @@ Yesterday we worked on Project2 most of the day. We were able to get a lot done 
 # Wednesday 2/09/2022
 
 ### Justin Breaux
+Yesterday we got to meet with Cognizant, the client that we will be interviewing with at the end of training, which was very informative. Then we learned about the Spring Framework and got to see some of it in action. We also got some time to work on our portfolios. Today we’ll be diving deeper into Spring, and hopefully we can start implementing some of it in our project. 
 
 ### Elias Calagiu
+Yesterday we met with our Anchor Client Cognizant CDE which was pretty exciting. We worked on our portfolios for a little while and then learned about the Spring Framework, the dependency injection that is vital to that framework. Then learned about the Spring Bean lifecycle and annotations. Today I look forward to learning more about Spring frameworks and hopefully implementing it into our project. 
 
 ### Eric Florence
+In the morning we met with the client Cognizant and went through their presentation. After we spent the rest of the day in training talking about Spring going over modules, beans, and bean lifecycle.
 
 ### Jessie Guadarrama
+On Tuesday we covered Spring and the various frameworks and libraries it consists of, and I learned about beans, different dependency injections, and various annotations used in Spring. We also attended a meet and greet with Cognizant to learn about the company and I am very excited to someday work with them. After training, I reviewed notes and finished phase one of my portfolio to be submitted.
 
 ### Mario Jimenez
 Yesterday we met with the client that wants to hire us which is Cognizant CDE, seems like
