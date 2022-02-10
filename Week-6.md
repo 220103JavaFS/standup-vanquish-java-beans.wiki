@@ -55,14 +55,19 @@ a pretty interesting company, we were able to ask some questions. After that we 
 # Thursday 2/10/2022
 
 ### Justin Breaux
+Yesterday we learned more about Spring Modules and Projects, specifically Spring Boot and Spring MVC. I also took the weekly assessment and put the finishing touches on my phase 1 submission of my portfolio. Our scrum team was able to get a bit of work done on our project 2 front end. 
 
 ### Elias Calagiu
+Yesterday learned about Spring Projects and Spring Boot specifically along with with Spring MVC implementation. Worked on a little exercise with bean wiring. Afterwards got together with Jessie and got the skeleton of our Decisions component up and running. Spent some time trying to log responses from the IMDB api and populate random movies from the array of objects we get back from the api. Today I look forward to hopefully finishing Spring stuff and getting more work done on our project.
 
 ### Eric Florence
+Spent most of the day in training learning more about Spring, Spring Boot, Spring MVC, Annotations, and the lifecycle of the framework. In between training sessions our scrum team spent time working on our front end while we’re waiting to finish back-end framework training. I was able to get an Angular app boilerplate up and running and finish out the logic and basic HTML template for the searching/favoriting feature.
 
 ### Jessie Guadarrama
+Yesterday we covered Spring Boot and Spring MVC which are part of the Spring environment and worked on an exercise for creating Spring Beans and the different ways for wiring them. With the demos, I felt more comfortable setting up Spring projects in an application, and I managed to take the weekly quiz on Angular. After training, I went over notes and met up with Elias to get the decisions component built and functioning.
 
 ### Mario Jimenez
+Yesterday we started the day working in our portfolio during standup, got that completed and submitted for phase 1. Then we went on to talk about Spring Boot & Spring MVC which we will be using for our project2. Spring seems like it has a lot of information but also seems to easy the developing process. Today I'm looking forward to learning more about MVC and actually get into Spring Data , so we can start connecting to our database and build our functioning back-end.
 
 # Friday 2/11/2022
 
