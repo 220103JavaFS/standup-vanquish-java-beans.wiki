@@ -75,6 +75,7 @@ Yesterday we started the day working in our portfolio during standup, got that c
 Yesterday we learned about Spring Data JPA and started working on an assignment with a full stack front end and back end using Spring Data. Today we’ll finish that up and learn about RabbitMQ. This weekend, I should be able to put a significant amount of work in for my feature of the project.
 
 ### Elias Calagiu
+Yesterday went over SpringData and JPA along with its annotations. Then did a long activity in the afternoon building th ebackend for a pokemon project. After training got together with Jessie to work more on our project and today I look forward to finishing yesterday's activity and learning about RabbitMQ.
 
 ### Eric Florence
 In training went over Spring Data, its annotations and then did a demo building a backend that creates a database. Then after the demo we we got an practice assignment to use spring data with an angular app to connect our frameworks for a full stack app.
