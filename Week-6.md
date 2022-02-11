@@ -72,11 +72,15 @@ Yesterday we started the day working in our portfolio during standup, got that c
 # Friday 2/11/2022
 
 ### Justin Breaux
+Yesterday we learned about Spring Data JPA and started working on an assignment with a full stack front end and back end using Spring Data. Today we’ll finish that up and learn about RabbitMQ. This weekend, I should be able to put a significant amount of work in for my feature of the project.
 
 ### Elias Calagiu
 
 ### Eric Florence
+In training went over Spring Data, its annotations and then did a demo building a backend that creates a database. Then after the demo we we got an practice assignment to use spring data with an angular app to connect our frameworks for a full stack app.
 
 ### Jessie Guadarrama
+Learned more about Spring yesterday and covered Spring Data which helps set up our database in the back end. Followed along in the demos and also did an exercise with my  scrum team to help familiarize ourselves with Spring Data. After training, I spent some time going over the notes and working on creating a function for randomizing the movies being pulled from the API. Today, I hope to solve the exercise and finish the decisions functionality.
 
 ### Mario Jimenez
+Yesterday we learned about SpringData, JPA & JPA Annotations. We were able to see a demo of how it all connects to the database which was really cool, it seems a lot simpler and easier than JDBC.  After that we started working on the PokeFront demo which was pretty fun. Today I’m looking forward to finishing this and learning some more things to integrate in our project.
