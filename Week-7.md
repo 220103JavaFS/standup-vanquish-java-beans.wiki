@@ -34,3 +34,34 @@ Yesterday I had my weekly QC assessment and 1 on 1 which I think both went well 
 ### Mario Jimenez
 Yesterday we spent most of the day waiting on QC. While that was going we were able to get the pipeline going for both front-end, back-end which was great. After that we got some done in the back-end to get the cookies done for user login. Today I’m looking forward to get the front-end side of that part done along with the registration.
 
+# Wednesday 2/16/2022
+
+### Justin Breaux
+Yesterday we went over some Hibernate settings, then learned about Microservices Architecture and data concepts, followed by a demo using ETL with Talend. Afterward, we had some time to work on our project, so I worked a bit on the group feature front end. 
+
+### Elias Calagiu
+Yesterday we had training going over Hibernate settings, Microservices Architecture and the data lifecycle. Had an ETL demo using Talend. Afterwards had some time to work on the project and making progress on getting the decisions component to have full stack functionality. Looking forward to getting close on that front today. 
+
+
+### Eric Florence
+In training we went over Hibernate settings to control access amount for database schema changes throughout project lifecycle. Then went of Microservice Architecture and Data lifecycles with a demo on ETL doing some basic data prep and analysis in Talend. Then spent the rest of the day working on our project2, got done most of the stack for the favorites feature. 
+
+### Jessie Guadarrama
+On Tuesday, we covered the data lifecycle and data as a concept as well as learned about microservices and Hibernate settings which control the schema. We did a demo in training on Talend which covered data ETL and how the app can create a functional database that can process and manage data. After training, I went over the notes and spent some hours working on the decisions component of my project and added some basic backend methods.
+
+# Thursday 2/17/2022
+
+### Justin Breaux
+Yesterday we learned about data warehouses, lakes, and marts and about different schemas. We had a lot of time to work on our projects, and we were able to get user sessions figured out since we lost our team member who had worked on those.
+
+### Elias Calagiu
+Yesterday we learned about Data Warehouses, specifically star and snowflake schema. We worked on the project for most of the day and after training. Jessie and I were able to get each individual decisions coming back as a decisions object with whether or not a particular movie was liked or disliked as boolean. 
+
+
+### Eric Florence
+In training we went over data some more covering warehouses, data marts, star/snowflake schemas. Then had a lot of time during the day to work on our project and catch up on missing mario. Got cookies working with users/logins and registrations. 
+
+### Jessie Guadarrama
+Yesterday, we got more in depth with data and different schemas. We followed along in a demo in AWS and had most of the day to work on our project. I managed to set up and create the objects for each like and dislike after a user decides on a movie. Today I hope to be able to send our objects to the database and store them.
+
+
