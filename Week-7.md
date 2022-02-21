@@ -64,4 +64,19 @@ In training we went over data some more covering warehouses, data marts, star/sn
 ### Jessie Guadarrama
 Yesterday, we got more in depth with data and different schemas. We followed along in a demo in AWS and had most of the day to work on our project. I managed to set up and create the objects for each like and dislike after a user decides on a movie. Today I hope to be able to send our objects to the database and store them.
 
+# Friday 2/18/2022
+
+### Justin Breaux
+Yesterday we learned about NoSQL, big data, and Hadoop, which concluded our content for our course. I was able to implement all of the group management functionality and insert the component to the user profile page.
+
+### Elias Calagiu
+Yesterday we talked about Big Data and NoSQL followed by a MongoDb demo. Worked on our project for a total of a good five and a half hours and finally got the decisions we make on the front end getting to be recorded on the backend and persisting in the database. Today looking forward to putting together the logic that will choose a winner based on the most true booleans in the choice column for each movie in a group and presenting some stuff. 
+
+### Eric Florence
+Friday we did scrum group presentations on messaging queues with the rest of the cohort and then had the rest of the day to work on our project. Spent Saturday/Sunday working on the project as well and finally got all our functionality worked out and presentation planned.
+
+### Jessie Guadarrama
+Yesterday, we covered big data and how it is managed and analyzed, and we went over Hadoops which works well with big data. We also did a demo on MongoDB and played with data in the CLI. After training, we worked on the project and finally got our decisions data to pass into the database. Today I hope to get final methods implemented to add finishing touches this weekend.
+
+
 
