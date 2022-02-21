@@ -73,7 +73,8 @@ Yesterday we learned about NoSQL, big data, and Hadoop, which concluded our cont
 Yesterday we talked about Big Data and NoSQL followed by a MongoDb demo. Worked on our project for a total of a good five and a half hours and finally got the decisions we make on the front end getting to be recorded on the backend and persisting in the database. Today looking forward to putting together the logic that will choose a winner based on the most true booleans in the choice column for each movie in a group and presenting some stuff. 
 
 ### Eric Florence
-Friday we did scrum group presentations on messaging queues with the rest of the cohort and then had the rest of the day to work on our project. Spent Saturday/Sunday working on the project as well and finally got all our functionality worked out and presentation planned.
+Yesterday we finished data talking about big data, NoSQL, and management systems like Hadoop with a demo on mongodb. After training spent the rest of the day and after work working on our project. Got most of the functionality done and some uniform styling.
+
 
 ### Jessie Guadarrama
 Yesterday, we covered big data and how it is managed and analyzed, and we went over Hadoops which works well with big data. We also did a demo on MongoDB and played with data in the CLI. After training, we worked on the project and finally got our decisions data to pass into the database. Today I hope to get final methods implemented to add finishing touches this weekend.
