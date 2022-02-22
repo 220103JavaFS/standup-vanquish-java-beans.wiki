@@ -12,7 +12,7 @@ Friday we did scrum group presentations on messaging queues with the rest of the
 ### Jessie Guadarrama
 For Friday, my scrum team did a presentation on messaging queues and learned about how NASA implements it in its technology. This weekend we spent working on finishing our project and got the main components working. I also studied some notes and finished phase 2 of my portfolio to submit.
 
-# Tuesday 2/22/2022
+# Tuesday 2/22/2022 - Project 2 Retrospective 
 
 ### Challenges
 
