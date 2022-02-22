@@ -4,7 +4,7 @@
 Last Friday we did a project with our scrum team on messaging queues where we researched NASA’s use of AWS SQS and their GMSEC. For the rest of the day and a lot of the weekend, we went through and got our project 2 as functional as we could get it. Today is our presentation and QC.
 
 ### Elias Calagiu
-
+Last Friday we presented a powerpoint on NASA and the messaging queues they use. The rest of the day and much of the weekend was spent finishing our project. Look forward to our presentation today and QC afterwards.
 
 ### Eric Florence
 Friday we did scrum group presentations on messaging queues with the rest of the cohort and then had the rest of the day to work on our project. Spent Saturday/Sunday working on the project as well and finally got all our functionality worked out and presentation planned.
