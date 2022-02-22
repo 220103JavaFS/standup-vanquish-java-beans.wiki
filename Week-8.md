@@ -26,6 +26,7 @@ For Friday, my scrum team did a presentation on messaging queues and learned abo
 * Our SCRUM team pulled together really well, especially after we lost Mario. Our collaboration and communication was excellent which allowed us to overcome our challenges and pull together a great application that almost met all our initial goals. 
 * We were initially able to set up a working pipeline before losing the accounts and had our S3 bucket communicating with the EC2 for a fully remote served application
 * All of our core functionality was reached and especially getting the decisions feature to work with groups of multiple users felt like a great accomplishment.
+* Overall, the amount we learned and were able to develop was a major milestone in all of our programming journeys. 
 
 ### Future Development 
 
@@ -36,6 +37,7 @@ For Friday, my scrum team did a presentation on messaging queues and learned abo
 * For groups we would have liked to give the admin the ability to see/remove users 
 * Spending so much time on the decisions component logic didn't give us the chance to work on the display logic for buttons and overall appearance. 
 * We had the initial idea that after favoriting a movie/show, the API would feed them on their user profile the upcoming dates to watch. 
+* We ultimately weren't able to get to the logic of 'rounds' with movie voting. How it is now, only one round is ever produced but we have liked to after multiple rounds in case a group didn't want to go with the winning movie. 
 
 ### What We Learned
 
