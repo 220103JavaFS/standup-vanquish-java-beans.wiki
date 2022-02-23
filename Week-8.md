@@ -46,3 +46,18 @@ For Friday, my scrum team did a presentation on messaging queues and learned abo
 * Struggling initially with our entity models showed us more of the quirks and functionality of Spring Data and how to get the different relationships to work the way they needed. 
 * We learned a lot about observables and subscriptions, especially going through the decisions component when trying to do nested subscription requests. 
 * We learned a lot about data types in Angular and what the framework is looking for, especially when making http requests. 
+
+
+# Wednesday 2/23/2022
+
+### Justin Breaux
+Yesterday we got our project 3 assignment and came to together to determine how we were going to organize ourselves. Our team will be working on user login and registration and I volunteered to be part of the pipeline team. Yester day I also resubmitted my new portfolio. 
+
+### Elias Calagiu
+Yesterday we got the project 3 handoff from Kenny. Then got together with our batch and assigned roles - our scrum team will be working on the login/register feature. After lunch we spent the rest of the day working on project 3; ran into some issues transferring files over but Jessie and Eric ended up figuring that out. just after training ended for the day. After training got started studying for the automated panel we have next monday. 
+
+### Eric Florence
+Got our project3 assignment from Kenny, organized with our batch and created groups for tackling features, pipeline and design. Then spent time setting up the initial projects in Spring and Angular and started getting into TDD. Had a mini meeting with our design group and then after training spent some time getting basic design ideas for the login and product listings. 
+
+### Jessie Guadarrama
+Yesterday we got assigned our project 3 and split up into our teams for each feature. My scrum team was assigned the login/user functionality and we set up our basic 3 layer structure. Today we hope to get TDD implemented and then add implementation to our necessary methods. I am also part of the front end design team and we started by deciding how we want to structure the web page.
